@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Medical Donation Records</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+     height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("C:/Users/Surface/Documents/CHARITY/charity.jpeg");
+    background-size: cover;
+}
+
+
+/* Header */
+
+header{
+background:#2c3e50;
+color:white;
+padding:15px;
+text-align:center;
+}
+
+/* Table */
+
+table{
+width:80%;
+margin:40px auto;
+border-collapse:collapse;
+background:white;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+th,td{
+padding:12px;
+border:1px solid #ccc;
+text-align:center;
+}
+
+th{
+background:#e74c3c;
+color:white;
+}
+
+/* Back Button */
+
+.btn{
+display:block;
+width:120px;
+margin:20px auto;
+padding:10px;
+background:#3498db;
+color:white;
+text-align:center;
+text-decoration:none;
+border-radius:5px;
+}
+
+.btn:hover{
+background:#2980b9;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h2>Medical Donation Records</h2>
+</header>
+
+<table id="medicalTable">
+
+<tr>
+<th>Donor Name</th>
+<th>Patient Name</th>
+<th>Hospital</th>
+<th>Amount</th>
+</tr>
+
+</table>
+
+<a href="admin.html" class="btn">Back</a>
+
+<script>
+
+var records = JSON.parse(localStorage.getItem("medicalDonations")) || [];
+
+var table = document.getElementById("medicalTable");
+
+records.forEach(function(data){
+
+var row = table.insertRow();
+
+row.insertCell(0).innerHTML = data.donor;
+row.insertCell(1).innerHTML = data.patient;
+row.insertCell(2).innerHTML = data.hospital;
+row.insertCell(3).innerHTML = data.amount;
+
+});
+
+</script>
+
+</body>
+</html>

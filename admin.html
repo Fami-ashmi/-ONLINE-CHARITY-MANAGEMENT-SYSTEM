@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+     height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("C:/Users/Surface/Documents/CHARITY/cha.jpeg");
+    background-size: cover;
+}
+
+header{
+background:#2c3e50;
+color:white;
+padding:15px;
+text-align:center;
+}
+
+.dashboard{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.card{
+background:white;
+width:220px;
+margin:20px;
+padding:25px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.card h3{
+color:#2c3e50;
+}
+
+button{
+padding:10px 20px;
+background:#3498db;
+border:none;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#2980b9;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h2>Admin Dashboard</h2>
+
+
+
+
+</header>
+
+<div class="dashboard">
+
+<div class="card">
+<h3>Food Donations</h3>
+<p>Manage food donations</p>
+<button onclick="viewFood()">View</button>
+</div>
+
+<div class="card">
+<h3>Medical Donations</h3>
+<p>Manage medical support</p>
+<button onclick="viewMedical()">View</button>
+</div>
+
+<div class="card">
+<h3>Education Donations</h3>
+<p>Manage education support</p>
+<button onclick="viewEducation()">View</button>
+</div>
+
+<div class="card">
+<h3>Clothes Donations</h3>
+<p>Manage clothes support</p>
+<button onclick="viewClothes()">View</button>
+</div>
+
+</div>
+<div class="back">
+<a href="home.html">⬅ Back to home Dashboard</a>
+</div>
+
+<script>
+
+function viewFood(){
+alert("Food Donation Records");
+window.location.href="food_details.html";
+}
+
+function viewMedical(){
+alert("Medical Donation Records");
+window.location.href="medical_details.html";
+}
+
+function viewEducation(){
+alert("Education Donation Records");
+window.location.href="education_details.html";
+}
+
+function viewClothes(){
+alert("Clothes Donation Records");
+window.location.href="clothes_details.html";
+}
+
+</script>
+
+</body>
+</html>

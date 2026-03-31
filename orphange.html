@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Orphanage Donation</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f4f6f9;
+background-image:url("C:/Users/Surface/Documents/CHARITY/orphanage.jpg");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+height:100vh;
+}
+
+/* Header */
+
+header{
+background:#2c3e50;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-size:18px;
+}
+
+nav a:hover{
+color:#f1c40f;
+}
+
+/* Main Section */
+
+.container{
+text-align:center;
+padding:50px;
+}
+
+.container h1{
+color:#f0f2f5;
+}
+
+/* Form */
+
+.form-box{
+background:white;
+width:400px;
+margin:auto;
+padding:30px;
+border-radius:10px;
+box-shadow:0px 0px 10px gray;
+}
+
+.form-box select,
+.form-box input{
+width:90%;
+padding:10px;
+margin:10px;
+}
+
+.form-box button{
+background:#27ae60;
+color:white;
+border:none;
+padding:10px 20px;
+cursor:pointer;
+}
+
+.form-box button:hover{
+background:#2ecc71;
+}
+
+/* Footer */
+
+footer{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h2>CharityConnect</h2>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="campaigns.html">Campaigns</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="container">
+
+<h1>Orphanage Donation</h1>
+<p>Select your district and choose an orphanage.</p>
+
+<div class="form-box">
+
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Email">
+
+<!-- District Selection -->
+
+<select id="district" onchange="showOrphanage()">
+
+<option value="">Select District</option>
+<option value="kasaragod">Kasaragod</option>
+<option value="kannur">Kannur</option>
+<option value="wayanad">Wayanad</option>
+<option value="kozhikode">Kozhikode</option>
+<option value="malappuram">Malappuram</option>
+<option value="palakkad">Palakkad</option>
+<option value="thrissur">Thrissur</option>
+<option value="ernakulam">Ernakulam</option>
+<option value="idukki">Idukki</option>
+<option value="kottayam">Kottayam</option>
+<option value="alappuzha">Alappuzha</option>
+<option value="pathanamthitta">Pathanamthitta</option>
+<option value="kollam">Kollam</option>
+<option value="thiruvananthapuram">Thiruvananthapuram</option>
+
+</select>
+
+<!-- Orphanage List -->
+
+<select id="orphanage">
+
+<option>Select Orphanage</option>
+
+</select>
+
+<input type="number" placeholder="Donation Amount">
+
+<button onclick="thankYou()">Donate</button>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Online Charity Management System</p>
+
+</footer>
+
+<script>
+
+function showOrphanage(){
+
+var district=document.getElementById("district").value;
+var orphanage=document.getElementById("orphanage");
+
+orphanage.innerHTML="";
+
+if(district=="kasaragod"){
+orphanage.innerHTML="<option>Santhwana Orphanage</option><option>Hope Children's Home</option>";
+}
+
+else if(district=="kannur"){
+orphanage.innerHTML="<option>St. Joseph Orphanage</option><option>Mercy Home</option>";
+}
+
+else if(district=="wayanad"){
+orphanage.innerHTML="<option>Good Shepherd Orphanage</option><option>Little Flower Home</option>";
+}
+
+else if(district=="kozhikode"){
+orphanage.innerHTML="<option>JDT Islam Orphanage</option><option>Peace Children Home</option>";
+}
+
+else if(district=="malappuram"){
+orphanage.innerHTML="<option>Ansar Orphanage</option><option>Darul Huda Children Home</option>";
+}
+
+else if(district=="palakkad"){
+orphanage.innerHTML="<option>Karuna Orphanage</option><option>Hope Care Home</option>";
+}
+
+else if(district=="thrissur"){
+orphanage.innerHTML="<option>Pope Paul Mercy Home</option><option>Santhwana Children Home</option>";
+}
+
+else if(district=="ernakulam"){
+orphanage.innerHTML="<option>Vimala Orphanage</option><option>Children Welfare Home</option>";
+}
+
+else if(district=="idukki"){
+orphanage.innerHTML="<option>St. Mary's Children Home</option><option>Holy Family Orphanage</option>";
+}
+
+else if(district=="kottayam"){
+orphanage.innerHTML="<option>St. Joseph Children's Home</option><option>Mercy Orphanage</option>";
+}
+
+else if(district=="alappuzha"){
+orphanage.innerHTML="<option>Santhwanam Orphanage</option><option>Care Children's Home</option>";
+}
+
+else if(district=="pathanamthitta"){
+orphanage.innerHTML="<option>Divine Love Orphanage</option><option>Hope Children's Trust</option>";
+}
+
+else if(district=="kollam"){
+orphanage.innerHTML="<option>Infant Jesus Orphanage</option><option>Peace Home</option>";
+}
+
+else if(district=="thiruvananthapuram"){
+orphanage.innerHTML="<option>Christ Nagar Orphanage</option><option>Good Hope Children's Home</option>";
+}
+
+}
+
+function donate(){
+
+alert("Thank you for your donation!");
+
+
+}
+
+
+
+
+function thankYou(){
+
+window.location.href="thankyou.html";
+
+}
+
+
+
+</script>
+
+</body>
+</html>

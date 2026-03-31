@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Charity Campaigns</title>
+
+<style>
+
+body{
+margin:0;
+font-family: Arial;
+background:#f4f6f9;
+}
+
+/* Header */
+
+header{
+background:#2c3e50;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-size:18px;
+}
+
+nav a:hover{
+color:#f1c40f;
+}
+
+/* Page Title */
+
+.title{
+text-align:center;
+padding:30px;
+}
+
+.title h1{
+color:#2c3e50;
+}
+
+/* Campaign Cards */
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+padding:20px;
+}
+
+.card{
+background:white;
+width:280px;
+border-radius:10px;
+box-shadow:0px 0px 10px gray;
+overflow:hidden;
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+text-align:center;
+}
+
+.card-content h3{
+color:#2c3e50;
+}
+
+.card-content p{
+font-size:14px;
+color:#555;
+}
+
+.card-content button{
+background:#27ae60;
+border:none;
+padding:10px 20px;
+color:white;
+cursor:pointer;
+margin-top:10px;
+}
+
+.card-content button:hover{
+background:#2ecc71;
+}
+
+
+
+
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header>
+
+<h2>CharityConnect</h2>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="campaigns.html">Campaigns</a>
+<a href="donate.html">Donate</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<!-- Title -->
+
+<section class="title">
+
+<h1>Our Charity Campaigns</h1>
+<p>Support our campaigns and help people in need.</p>
+
+</section>
+
+<!-- Campaign Cards -->
+
+<div class="container">
+
+<div class="card">
+<img src="C:\Users\Surface\Documents\CHARITY\food.jpg.jpeg" alt="">
+<div class="card-content">
+<h3>Food for Poor</h3>
+<p>Help us provide daily meals for homeless people and poor families.</p>
+<button onclick="donate('food.html')">Donate</button>
+</div>
+</div>
+
+<div class="card">
+<img src="C:\Users\Surface\Documents\CHARITY\clothg.jpg" alt="">
+<div class="card-content">
+<h3>Clothes Donation Drive</h3>
+<p>Donate your unused clothes to help provide warmth and dignity to people in need.</p>
+<button onclick="donate('clothes.html')">Donate</button>
+</div>
+</div>
+<div class="card">
+<img src="C:\Users\Surface\Documents\CHARITY\education.jpg.jpg" alt="">
+<div class="card-content">
+<h3>Education Support</h3>
+<p>Support education for underprivileged children and school supplies.</p>
+
+<button onclick="donate('education.html')">Donate</button>
+</div>
+</div>
+
+<div class="card">
+<img src="C:\Users\Surface\Documents\CHARITY\medi.jpg" alt="">
+<div class="card-content">
+<h3>Medical Help</h3>
+<p>Provide medical treatment and medicines for needy patients.</p>
+<button onclick="donate('medical.html')">Donate</button>
+</div>
+</div>
+
+<div class="card">
+<img src="C:\Users\Surface\Documents\CHARITY\Orphanage.jpg" alt="">
+<div class="card-content">
+<h3>Orphan Support</h3>
+<p>Help orphan children with food, education and shelter.</p>
+<button onclick="donate('orphange.html')">Donate</button>
+</div>
+</div>
+
+</div>
+
+
+
+
+
+
+<script>
+
+function donate(page){
+alert("Thank you for supporting this campaign!");
+console.log("Redirecting  to :"+page);
+window.location.href= page;
+}
+
+</script>
+
+</body>
+</html>

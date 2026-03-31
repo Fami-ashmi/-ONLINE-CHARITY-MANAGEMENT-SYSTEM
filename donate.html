@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donate - Charity Management System</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* Donation Form Styling */
+
+
+.container{
+width:400px;
+margin:50px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+body {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("C:/Users/Surface/Documents/CHARITY/charity.1.jpeg");
+    background-size: cover;
+}
+
+input, select{
+width:90%;
+padding:10px;
+margin:10px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+padding:12px 25px;
+background:#27ae60;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+font-size:16px;
+}
+
+button:hover{
+background:#219150;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+
+<div class="container">
+
+<h2>Donate Now</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="number" placeholder="Donation Amount" required>
+
+<label>Select Charity Type</label>
+
+<select id="charityType">
+
+<option value="">Choose Charity</option>
+<option value="food">Food Donation</option>
+<option value="medical">Medical Help</option>
+<option value="education">Education Support</option>
+<option value="clothes">Clothes Donation</option>
+
+</select>
+
+<br>
+
+<button type="button" onclick="redirectPage()">Donate</button>
+
+</form>
+
+</div>
+
+
+<script>
+
+function redirectPage(){
+
+var charity = document.getElementById("charityType").value;
+
+if(charity=="food"){
+window.location.href="food.html";
+}
+
+else if(charity=="medical"){
+window.location.href="medical.html";
+}
+
+else if(charity=="education"){
+window.location.href="education.html";
+}
+
+else if(charity=="clothes"){
+window.location.href="clothes.html";
+}
+
+else{
+alert("Please select a charity type");
+}
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+    body{
+font-family: Arial, sans-serif;
+     height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("C:/Users/Surface/Documents/CHARITY/charity.avif");
+    background-size: cover;
+}
+
+.container{
+width:400px;
+margin:50px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+input, textarea, select{
+width:90%;
+padding:10px;
+margin:10px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+padding:10px 20px;
+background:#f39c12;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#e67e22;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+    
+
+<div class="container">
+
+<h2>Submit Help Request</h2>
+
+<form id="requestForm">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="text" placeholder="Contact Number" required>
+
+<select required>
+
+<option value="">Select Help Type</option>
+<option value="Food">Food Help</option>
+<option value="Medical">Medical Help</option>
+<option value="Education">Education Support</option>
+<option value="Clothes">Clothes Help</option>
+
+</select>
+
+<textarea placeholder="Describe your situation"></textarea>
+
+<button type="submit">Submit Request</button>
+
+</form>
+
+</div>
+
+<script>
+
+document.getElementById("requestForm").addEventListener("submit", function(e){
+
+e.preventDefault();
+
+alert("Your request has been submitted successfully!");
+
+window.location.href="index.html";
+
+});
+
+</script>
+
+</body>
+</html>

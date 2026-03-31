@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Education Support</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+body{
+font-family: Arial, sans-serif;
+     height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("C:/Users/Surface/Documents/CHARITY/education new.jpg");
+    background-size: cover;
+}
+.container{
+width:400px;
+margin:50px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+input, textarea{
+width:90%;
+padding:10px;
+margin:10px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+padding:10px 20px;
+background:#3498db;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#2980b9;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+
+<div class="container">
+
+<h2>Support Education</h2>
+
+<form id="educationForm">
+
+<input type="text" placeholder="Donor Name" required>
+
+<input type="text" placeholder="Student Name" required>
+
+<input type="text" placeholder="School / College Name" required>
+
+<input type="number" placeholder="Donation Amount" required>
+
+<textarea placeholder="Education Details"></textarea>
+
+<button type="submit">Submit Donation</button>
+
+</form>
+
+</div>
+
+<script>
+
+document.getElementById("educationForm").addEventListener("submit", function(e){
+
+e.preventDefault();
+
+alert("Thank you for supporting Education!");
+
+window.location.href="thankyou.html";
+
+});
+
+</script>
+
+</body>
+</html>
